@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0283-move-zeroes](https://github.com/JogGiri/leetcode-code/tree/master/0283-move-zeroes) |
 | [1512-number-of-good-pairs](https://github.com/JogGiri/leetcode-code/tree/master/1512-number-of-good-pairs) |
 ## Hash Table
 |  |
@@ -24,4 +25,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1512-number-of-good-pairs](https://github.com/JogGiri/leetcode-code/tree/master/1512-number-of-good-pairs) |
+## Two Pointers
+|  |
+| ------- |
+| [0283-move-zeroes](https://github.com/JogGiri/leetcode-code/tree/master/0283-move-zeroes) |
 <!---LeetCode Topics End-->
